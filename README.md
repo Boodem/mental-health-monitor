@@ -94,6 +94,6 @@ Une fois l'interface lancée, essayez ces phrases (en anglais, car le modèle a 
 
 ## 👤 Auteur
 
-Ailyas Filali - IT Student
+Ailyas Filali - IT/Data Science Student
 
 *Projet réalisé dans le cadre de mon apprentissage en Data Science*
